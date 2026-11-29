@@ -1,0 +1,35 @@
+{
+  "rehearsal": {
+    "action": "register",
+    "show_id": "shadow-dimming",
+    "lower": 8,
+    "upper": 12,
+    "station_a": "lamp-a",
+    "station_b": "lamp-b"
+  },
+  "opening": {
+    "show_id": "shadow-dimming",
+    "a_initial": 6,
+    "b_initial": 4,
+    "a_lower": 4,
+    "a_upper": 6,
+    "b_lower": 4,
+    "b_upper": 6
+  },
+  "change": {
+    "show_id": "shadow-dimming",
+    "change_id": "matinee-shift",
+    "a_lower": 2,
+    "a_upper": 4,
+    "b_lower": 6,
+    "b_upper": 8
+  },
+  "rejected_change": {
+    "show_id": "shadow-dimming",
+    "change_id": "too-bright",
+    "a_lower": 2,
+    "a_upper": 5,
+    "b_lower": 6,
+    "b_upper": 8
+  }
+}

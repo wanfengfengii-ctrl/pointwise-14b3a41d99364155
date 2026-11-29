@@ -1,0 +1,14 @@
+{
+  "sample_id": "fixed-evening",
+  "show_id": "evening",
+  "lower": 8,
+  "upper": 12,
+  "station_a": "lamp-a",
+  "station_b": "lamp-b",
+  "readings": [
+    {"side": "A", "gear": 1, "brightness": 3},
+    {"side": "A", "gear": 2, "brightness": 4},
+    {"side": "B", "gear": 1, "brightness": 4},
+    {"side": "B", "gear": 2, "brightness": 9}
+  ]
+}
